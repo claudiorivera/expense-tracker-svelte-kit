@@ -9,7 +9,7 @@ type U = _FormPathLeaves<T>;
 	import type { WithElementRef, WithoutChildren } from "bits-ui";
 	import * as FormPrimitive from "formsnap";
 	import type { HTMLAttributes } from "svelte/elements";
-	import { cn } from "$lib/utils";
+	import { cn } from "#lib/utils";
 
 	let {
 		ref = $bindable(null),

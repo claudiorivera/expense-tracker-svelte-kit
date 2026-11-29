@@ -1,5 +1,5 @@
 import mongoose from "mongoose";
-import { env } from "$env/dynamic/private";
+import { MONGODB_URI } from "$app/env/private";
 
 /* 
   0 - disconnected
@@ -25,7 +25,7 @@ export async function dbConnect() {
 
 		await mongoose.disconnect();
 	}
-	await mongoose.connect(env.MONGODB_URI);
+	await mongoose.connect(MONGODB_URI);
 	mongoConnection.isConnected = 1;
 }
 

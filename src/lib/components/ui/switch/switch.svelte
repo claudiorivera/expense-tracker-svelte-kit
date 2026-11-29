@@ -3,7 +3,7 @@ import {
 	Switch as SwitchPrimitive,
 	type WithoutChildrenOrChild,
 } from "bits-ui";
-import { cn } from "$lib/utils";
+import { cn } from "#lib/utils";
 
 let {
 	ref = $bindable(null),

@@ -4,7 +4,7 @@ import {
 	type WithoutChildrenOrChild,
 } from "bits-ui";
 import ChevronUp from "lucide-svelte/icons/chevron-up";
-import { cn } from "$lib/utils";
+import { cn } from "#lib/utils";
 
 let {
 	ref = $bindable(null),

@@ -1,10 +1,10 @@
 <script lang="ts">
-import AddTransaction from "$lib/components/add-transaction.svelte";
-import Heading from "$lib/components/heading.svelte";
-import IncomeExpenseSummary from "$lib/components/income-expense-summary.svelte";
-import TransactionsList from "$lib/components/transactions-list.svelte";
-import { formatCurrency } from "$lib/format-currency";
-import { cn } from "$lib/utils";
+import AddTransaction from "#lib/components/add-transaction.svelte";
+import Heading from "#lib/components/heading.svelte";
+import IncomeExpenseSummary from "#lib/components/income-expense-summary.svelte";
+import TransactionsList from "#lib/components/transactions-list.svelte";
+import { formatCurrency } from "#lib/format-currency";
+import { cn } from "#lib/utils";
 import type { PageData } from "./$types";
 
 export let data: PageData;

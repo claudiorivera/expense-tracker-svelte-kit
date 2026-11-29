@@ -1,5 +1,5 @@
 import mongoose from "mongoose";
-import type { Transaction } from "$lib/types";
+import type { Transaction } from "#lib/types";
 
 const { model, models, Schema } = mongoose;
 

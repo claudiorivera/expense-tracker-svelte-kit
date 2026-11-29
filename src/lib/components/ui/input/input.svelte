@@ -4,7 +4,7 @@ import type {
 	HTMLInputAttributes,
 	HTMLInputTypeAttribute,
 } from "svelte/elements";
-import { cn } from "$lib/utils";
+import { cn } from "#lib/utils";
 
 type InputType = Exclude<HTMLInputTypeAttribute, "file">;
 

@@ -4,9 +4,9 @@ import { zod4 } from "sveltekit-superforms/adapters";
 import {
 	addTransactionFormSchema,
 	TransactionType,
-} from "$lib/add-transaction-form-schema";
-import { TransactionModel } from "$lib/models/transaction";
-import { dbConnect } from "$lib/mongoose-connect";
+} from "#lib/add-transaction-form-schema";
+import { TransactionModel } from "#lib/models/transaction";
+import { dbConnect } from "#lib/mongoose-connect";
 import type { PageServerLoad } from "./$types";
 
 const form = await superValidate(zod4(addTransactionFormSchema));

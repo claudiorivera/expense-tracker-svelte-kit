@@ -1,7 +1,7 @@
 import { faker } from "@faker-js/faker";
 import mongoose from "mongoose";
-import { TransactionModel } from "$lib/models/transaction";
-import type { Transaction } from "$lib/types";
+import { TransactionModel } from "#lib/models/transaction";
+import type { Transaction } from "#lib/types";
 
 export async function seed() {
 	await mongoose.connect(process.env.MONGODB_URI as string);
