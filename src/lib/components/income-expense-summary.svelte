@@ -1,6 +1,6 @@
 <script lang="ts">
-import { formatCurrency } from "#lib/format-currency";
-import type { Transaction } from "#lib/types";
+import { formatCurrency } from "#lib/format-currency.js";
+import type { Transaction } from "#lib/types.js";
 
 const { transactions }: { transactions: Array<Transaction> } = $props();
 

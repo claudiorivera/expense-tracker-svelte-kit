@@ -4,9 +4,9 @@ import { zod4 } from "sveltekit-superforms/adapters";
 import {
 	addTransactionFormSchema,
 	TransactionType,
-} from "#lib/add-transaction-form-schema";
-import { TransactionModel } from "#lib/models/transaction";
-import { dbConnect } from "#lib/mongoose-connect";
+} from "#lib/add-transaction-form-schema.js";
+import { TransactionModel } from "#lib/models/transaction.js";
+import { dbConnect } from "#lib/mongoose-connect.js";
 import type { PageServerLoad } from "./$types";
 
 const form = await superValidate(zod4(addTransactionFormSchema));
@@ -17,7 +17,7 @@ export const load: PageServerLoad = async () => {
 
 	const transactionDocs = await TransactionModel.find().lean();
 
-	const transactions = transactionDocs.map((transaction) => ({
+	const transactions = transactionDocs.map((transaction: any) => ({
 		...transaction,
 		_id: transaction._id.toString(),
 	}));

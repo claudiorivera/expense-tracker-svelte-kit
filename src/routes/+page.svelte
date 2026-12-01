@@ -3,14 +3,14 @@ import AddTransaction from "#lib/components/add-transaction.svelte";
 import Heading from "#lib/components/heading.svelte";
 import IncomeExpenseSummary from "#lib/components/income-expense-summary.svelte";
 import TransactionsList from "#lib/components/transactions-list.svelte";
-import { formatCurrency } from "#lib/format-currency";
-import { cn } from "#lib/utils";
+import { formatCurrency } from "#lib/format-currency.js";
+import { cn } from "#lib/utils.js";
 import type { PageData } from "./$types";
 
 const { data }: { data: PageData } = $props();
 
 const balance = $derived(
-	data.transactions.reduce((acc, curr) => acc + curr.amount, 0),
+	data.transactions.reduce((acc: number, curr: { amount: number }) => acc + curr.amount, 0),
 );
 </script>
 

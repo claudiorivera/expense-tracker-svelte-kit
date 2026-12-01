@@ -2,8 +2,8 @@
 import { Trash2Icon } from "lucide-svelte";
 import { fade } from "svelte/transition";
 import Button from "#lib/components/ui/button/button.svelte";
-import { formatCurrency } from "#lib/format-currency";
-import type { Transaction } from "#lib/types";
+import { formatCurrency } from "#lib/format-currency.js";
+import type { Transaction } from "#lib/types.js";
 import { enhance } from "$app/forms";
 
 const { transactions }: { transactions: Array<Transaction> } = $props();

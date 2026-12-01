@@ -5,7 +5,7 @@ import type {
 	HTMLButtonAttributes,
 } from "svelte/elements";
 import { tv, type VariantProps } from "tailwind-variants";
-import { cn } from "#lib/utils";
+import { cn } from "#lib/utils.js";
 
 export const buttonVariants = tv({
 	base: "ring-offset-background focus-visible:ring-ring inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm transition-colors focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&_svg]:pointer-events-none [&_svg]:size-4 [&_svg]:shrink-0",
