@@ -10,7 +10,10 @@ import type { PageData } from "./$types";
 const { data }: { data: PageData } = $props();
 
 const balance = $derived(
-	data.transactions.reduce((acc: number, curr: { amount: number }) => acc + curr.amount, 0),
+	data.transactions.reduce(
+		(acc: number, curr: { amount: number }) => acc + curr.amount,
+		0,
+	),
 );
 </script>
 
