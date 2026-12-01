@@ -1,17 +1,17 @@
 <script lang="ts">
-import AddTransaction from "$lib/components/add-transaction.svelte";
-import Heading from "$lib/components/heading.svelte";
-import IncomeExpenseSummary from "$lib/components/income-expense-summary.svelte";
-import TransactionsList from "$lib/components/transactions-list.svelte";
-import { formatCurrency } from "$lib/format-currency";
-import { cn } from "$lib/utils";
+import AddTransaction from "#lib/components/add-transaction.svelte";
+import Heading from "#lib/components/heading.svelte";
+import IncomeExpenseSummary from "#lib/components/income-expense-summary.svelte";
+import TransactionsList from "#lib/components/transactions-list.svelte";
+import { formatCurrency } from "#lib/format-currency.js";
+import { cn } from "#lib/utils.js";
 import type { PageData } from "./$types";
 
-export let data: PageData;
+const { data }: { data: PageData } = $props();
 
-$: balance = data.transactions.reduce((acc, curr) => {
-	return acc + curr.amount;
-}, 0);
+const balance = $derived(
+	data.transactions.reduce((acc: number, curr: { amount: number }) => acc + curr.amount, 0),
+);
 </script>
 
 <svelte:head>
@@ -23,11 +23,11 @@ $: balance = data.transactions.reduce((acc, curr) => {
   
   <div>
     <Heading title="Balance">
-      <span
-        slot="inline-content"
-        class={cn("text-green-500", balance < 0 && "text-red-500")}
-        >{formatCurrency(balance)}</span
-      >
+      {#snippet inlineContent()}
+        <span class={cn("text-green-500", balance < 0 && "text-red-500")}
+          >{formatCurrency(balance)}</span
+        >
+      {/snippet}
     </Heading>
     <IncomeExpenseSummary transactions={data.transactions} />
   </div>

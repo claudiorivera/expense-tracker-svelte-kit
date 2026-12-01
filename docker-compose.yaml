@@ -11,7 +11,7 @@ services:
       MONGO_INITDB_ROOT_PASSWORD: example
     networks:
       - mongo
-    
+
   mongo-express:
     image: mongo-express
     ports:

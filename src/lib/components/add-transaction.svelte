@@ -9,13 +9,15 @@ import {
 	type AddTransactionFormSchema,
 	addTransactionFormSchema,
 	TransactionType,
-} from "$lib/add-transaction-form-schema";
-import * as Form from "$lib/components/ui/form";
-import { Input } from "$lib/components/ui/input";
-import * as Select from "$lib/components/ui/select";
+} from "#lib/add-transaction-form-schema.js";
+import * as Form from "#lib/components/ui/form/index.js";
+import { Input } from "#lib/components/ui/input/index.js";
+import * as Select from "#lib/components/ui/select/index.js";
 
-export let form: SuperValidated<Infer<AddTransactionFormSchema>>;
+const { form }: { form: SuperValidated<Infer<AddTransactionFormSchema>> } =
+	$props();
 
+// svelte-ignore state_referenced_locally
 const _form = superForm(form, {
 	validators: zod4(addTransactionFormSchema),
 	autoFocusOnError: true,
@@ -32,7 +34,7 @@ const { form: formData, enhance } = _form;
 >
   <Form.Field form={_form} name="transactionType">
     <Form.Control>
-      {#snippet children({ props })}
+      {#snippet children({ props }: { props: Record<string, string | undefined> })}
         <Form.Label class="flex items-center gap-2">
           Transaction Type
           <Select.Root
@@ -49,7 +51,7 @@ const { form: formData, enhance } = _form;
               <Select.Item value={TransactionType.Expense} label="Expense" />
               <Select.Item value={TransactionType.Income} label="Income" />
             </Select.Content>
-            <Input type="hidden" name={props.name} value={$formData.transactionType} />
+            <Input type="hidden" name={props.name as string} value={$formData.transactionType ?? ""} />
           </Select.Root>
         </Form.Label>
       {/snippet}
@@ -60,7 +62,7 @@ const { form: formData, enhance } = _form;
   
   <Form.Field form={_form} name="description" class="text-right">
     <Form.Control>
-      {#snippet children({ props })}
+      {#snippet children({ props }: { props: Record<string, unknown> })}
         <Form.Label class="flex items-center gap-2">
           Description
           <Input class="w-40" {...props} bind:value={$formData.description}/>
@@ -73,7 +75,7 @@ const { form: formData, enhance } = _form;
   
   <Form.Field form={_form} name="amount" class="text-right">
     <Form.Control>
-      {#snippet children({ props })}
+      {#snippet children({ props }: { props: Record<string, unknown> })}
         <Form.Label class="flex items-center gap-2">
           Amount
           <Input class="w-40" {...props} bind:value={$formData.amount} type="number" step={0.01} />

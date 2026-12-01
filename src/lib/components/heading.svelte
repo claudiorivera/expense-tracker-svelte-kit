@@ -1,8 +1,13 @@
 <script lang="ts">
-export let title = "";
+import type { Snippet } from "svelte";
+
+const {
+	title = "",
+	inlineContent,
+}: { title?: string; inlineContent?: Snippet } = $props();
 </script>
 
 <h2 class="text-xl font-normal pb-1">
 	{title}:
-	<slot name="inline-content" />
+	{@render inlineContent?.()}
 </h2>
