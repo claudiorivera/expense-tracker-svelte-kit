@@ -7,11 +7,11 @@ import { formatCurrency } from "#lib/format-currency";
 import { cn } from "#lib/utils";
 import type { PageData } from "./$types";
 
-export let data: PageData;
+const { data }: { data: PageData } = $props();
 
-$: balance = data.transactions.reduce((acc, curr) => {
-	return acc + curr.amount;
-}, 0);
+const balance = $derived(
+	data.transactions.reduce((acc, curr) => acc + curr.amount, 0),
+);
 </script>
 
 <svelte:head>
@@ -23,11 +23,11 @@ $: balance = data.transactions.reduce((acc, curr) => {
   
   <div>
     <Heading title="Balance">
-      <span
-        slot="inline-content"
-        class={cn("text-green-500", balance < 0 && "text-red-500")}
-        >{formatCurrency(balance)}</span
-      >
+      {#snippet inlineContent()}
+        <span class={cn("text-green-500", balance < 0 && "text-red-500")}
+          >{formatCurrency(balance)}</span
+        >
+      {/snippet}
     </Heading>
     <IncomeExpenseSummary transactions={data.transactions} />
   </div>

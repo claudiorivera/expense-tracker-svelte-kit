@@ -14,8 +14,11 @@ import * as Form from "#lib/components/ui/form";
 import { Input } from "#lib/components/ui/input";
 import * as Select from "#lib/components/ui/select";
 
-export let form: SuperValidated<Infer<AddTransactionFormSchema>>;
+const {
+	form,
+}: { form: SuperValidated<Infer<AddTransactionFormSchema>> } = $props();
 
+// svelte-ignore state_referenced_locally
 const _form = superForm(form, {
 	validators: zod4(addTransactionFormSchema),
 	autoFocusOnError: true,

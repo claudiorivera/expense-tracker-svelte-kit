@@ -6,7 +6,7 @@ import { formatCurrency } from "#lib/format-currency";
 import type { Transaction } from "#lib/types";
 import { enhance } from "$app/forms";
 
-export let transactions: Array<Transaction>;
+const { transactions }: { transactions: Array<Transaction> } = $props();
 </script>
 
 <ul class="m-1 rounded bg-white p-1 shadow-sm">

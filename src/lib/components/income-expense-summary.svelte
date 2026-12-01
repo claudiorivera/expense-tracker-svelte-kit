@@ -2,19 +2,19 @@
 import { formatCurrency } from "#lib/format-currency";
 import type { Transaction } from "#lib/types";
 
-export let transactions: Array<Transaction>;
+const { transactions }: { transactions: Array<Transaction> } = $props();
 
-$: totalIncome = transactions
-	.filter((transaction) => transaction.amount > 0)
-	.reduce((acc, curr) => {
-		return acc + curr.amount;
-	}, 0);
+const totalIncome = $derived(
+	transactions
+		.filter((transaction) => transaction.amount > 0)
+		.reduce((acc, curr) => acc + curr.amount, 0),
+);
 
-$: totalExpenses = transactions
-	.filter((transaction) => transaction.amount <= 0)
-	.reduce((acc, curr) => {
-		return acc + curr.amount;
-	}, 0);
+const totalExpenses = $derived(
+	transactions
+		.filter((transaction) => transaction.amount <= 0)
+		.reduce((acc, curr) => acc + curr.amount, 0),
+);
 </script>
 
 <div class="m-1 rounded bg-white p-1 shadow-sm">
