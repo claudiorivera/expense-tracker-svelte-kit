@@ -21,7 +21,7 @@
 		"with-env": "dotenvx run --"
 	},
 	"devDependencies": {
-		"@biomejs/biome": "2.6.9",
+		"@biomejs/biome": "2.6.10",
 		"@dotenvx/dotenvx": "2.38.2",
 		"@faker-js/faker": "10.6.0",
 		"@sveltejs/adapter-vercel": "7.0.5",
