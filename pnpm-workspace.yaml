@@ -3,4 +3,6 @@ saveExact: true
 allowBuilds:
   esbuild: true
 overrides:
-  "@sveltejs/adapter-vercel>esbuild": "0.28.2"
+  "tar": ">=8.0.2"
+minimumReleaseAgeExclude:
+  - "@lucide/svelte@1.91.0"

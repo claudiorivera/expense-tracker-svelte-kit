@@ -1,5 +1,5 @@
 <script lang="ts">
-import { Trash2Icon } from "lucide-svelte";
+import { Trash2Icon } from "@lucide/svelte";
 import { fade } from "svelte/transition";
 import Button from "#lib/components/ui/button/button.svelte";
 import { formatCurrency } from "#lib/format-currency.js";

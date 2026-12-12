@@ -2,7 +2,7 @@
 	"name": "expense-tracker-svelte-kit",
 	"version": "0.0.1",
 	"private": true,
-	"packageManager": "pnpm@12.25.1",
+	"packageManager": "pnpm@12.29.0",
 	"type": "module",
 	"imports": {
 		"#lib": "./src/lib/index.js",
@@ -24,15 +24,16 @@
 		"@biomejs/biome": "2.6.10",
 		"@dotenvx/dotenvx": "2.38.2",
 		"@faker-js/faker": "10.6.0",
+		"@lucide/svelte": "1.91.0",
 		"@sveltejs/adapter-vercel": "7.0.5",
 		"@sveltejs/kit": "3.5.2",
 		"@sveltejs/vite-plugin-svelte": "7.3.3",
 		"@tailwindcss/vite": "4.3.5",
-		"@types/node": "26.6.11",
+		"@types/node": "26.6.12",
 		"bits-ui": "2.24.0",
+		"class-variance-authority": "0.7.1",
 		"clsx": "2.1.1",
 		"formsnap": "2.1.0",
-		"lucide-svelte": "1.0.1",
 		"mongoose": "9.13.4",
 		"svelte": "5.60.2",
 		"svelte-check": "4.7.9",
@@ -45,9 +46,5 @@
 		"typescript": "6.0.3",
 		"vite": "8.4.2",
 		"zod": "4.6.7"
-	},
-	"dependencies": {
-		"class-variance-authority": "0.7.1",
-		"lucide-react": "1.84.0"
 	}
 }
