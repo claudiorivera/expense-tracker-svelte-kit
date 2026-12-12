@@ -17,7 +17,7 @@ export const load: PageServerLoad = async () => {
 
 	const transactionDocs = await TransactionModel.find().lean();
 
-	const transactions = transactionDocs.map((transaction: any) => ({
+	const transactions = transactionDocs.map((transaction) => ({
 		...transaction,
 		_id: transaction._id.toString(),
 	}));
