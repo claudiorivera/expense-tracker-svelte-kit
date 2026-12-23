@@ -24,7 +24,7 @@
 		"@biomejs/biome": "2.6.11",
 		"@dotenvx/dotenvx": "2.38.2",
 		"@faker-js/faker": "10.6.0",
-		"@lucide/svelte": "1.94.0",
+		"@lucide/svelte": "1.95.0",
 		"@sveltejs/adapter-vercel": "7.0.5",
 		"@sveltejs/kit": "3.5.3",
 		"@sveltejs/vite-plugin-svelte": "7.3.3",
