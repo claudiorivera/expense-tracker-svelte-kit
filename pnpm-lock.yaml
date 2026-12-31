@@ -228,8 +228,8 @@ importers:
         specifier: 2.1.0
         version: 2.1.0(svelte@5.63.1)(sveltekit-superforms@3.1.0(@sveltejs/kit@3.7.0(@sveltejs/vite-plugin-svelte@7.4.0(svelte@5.63.1)(vite@8.4.6(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.18)))(svelte@5.63.1)(typescript@6.0.3)(vite@8.4.6(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.18)))(svelte@5.63.1)(typescript@6.0.3))
       mongoose:
-        specifier: 9.13.7
-        version: 9.13.7
+        specifier: 9.14.1
+        version: 9.14.1
       svelte:
         specifier: 5.63.1
         version: 5.63.1
@@ -1203,8 +1203,8 @@ packages:
     resolution: {integrity: sha512-5I/pX3C2gPEz1EDdYMdZwBx1b/jE/f+J+KItSUJ02uQZ66bbe7kHKjv2uqCHJWaMCagem3dyfWqoAcv+XYZ6aw==}
     engines: {node: '>=20.19.0'}
 
-  mongodb@7.9.1:
-    resolution: {integrity: sha512-OWtk/bcf8tx4Qe6lB8OsMksOwGGhC2FH+zl5UNwE+L7uz2VQDhCcnJThAvInEaBrEDaSsUWlMRbuFR4/TjF44w==}
+  mongodb@7.10.1:
+    resolution: {integrity: sha512-U6YbQgk4cW3Rj0JfCK/aIqIYeJiQufvj4IsLPrNY4jNyBCbxkSkkiv+Jy5sEY6lx1iWSgKAbr2yS2EL1gTWOPg==}
     engines: {node: '>=20.19.0'}
     peerDependencies:
       '@aws-sdk/credential-providers': ^3.806.0
@@ -1230,8 +1230,8 @@ packages:
       socks:
         optional: true
 
-  mongoose@9.13.7:
-    resolution: {integrity: sha512-KnXe/X2uRQb+fYOP5dSMmtoA8TJlv+NIgvHwSvx/qdp2jIypntnYDncfN7MCNml+9Qz/Cy4osYCUXhlg0xjpsw==}
+  mongoose@9.14.1:
+    resolution: {integrity: sha512-KTOc6bcBV8ixKqfJcbOy2uK7E3Ula+FmIQjDUDhsk9jCsAx2BCo9/anxSoBPnPbB+/kUlkWFnox6kqL8xjjHfQ==}
     engines: {node: '>=20.19.0'}
 
   mpath@0.9.0:
@@ -2361,17 +2361,17 @@ snapshots:
       '@types/whatwg-url': 13.0.0
       whatwg-url: 15.1.0
 
-  mongodb@7.9.1:
+  mongodb@7.10.1:
     dependencies:
       '@mongodb-js/saslprep': 1.6.3
       bson: 7.3.4
       mongodb-connection-string-url: 7.0.3
 
-  mongoose@9.13.7:
+  mongoose@9.14.1:
     dependencies:
       '@standard-schema/spec': 1.1.0
       kareem: 3.4.1
-      mongodb: 7.9.1
+      mongodb: 7.10.1
       mpath: 0.9.0
       mquery: 6.0.1
       ms: 2.1.3
